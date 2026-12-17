@@ -1,17 +1,17 @@
-# 🧠 Cerebro — Insights — 2026-12-17T05:43:49+00:00
+# 🧠 Cerebro — Insights — 2026-12-17T07:30:48+00:00
 
 > Cerebro piensa, no solo registra. Recomendaciones para UPTIME basadas en lo que vio en el scan.
 > Hallazgo: la API `/trending` de HuggingFace **no filtra por search** — usamos `/api/models?search=` (más fiable).
 
 ## 📊 Top movers (latest scan)
 
-*Último scan: `2026-12-17T05:12:02+00:00`*
+*Último scan: `2026-12-17T07:30:45+00:00`*
 
-- **heygen-com/hyperframes** ⭐108895 — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (2026-12-17)
-- **huggingface/diffusers** ⭐35116 — 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. (2026-12-17)
-- **mflux-community/mflux** ⭐2739 — Apple MLX native implementations of state-of-the-art generative image & video models (2026-12-17)
-- **tetherto/qvac** ⭐946 — Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, Windows, Android, iOS. (2026-12-17)
-- **AbrahamPaulJ/nightmare-mobile** ⭐464 — On-device, ComfyUI-style node graph for image/video/music generation on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter, LivePortrait, music models. Fully offline, no server, no account. (2026-12-16)
+- **BeatAPI/awesome-minimax-h3-prompts** ⭐231 — 🎬 Curated MiniMax H3 video generation prompts — cinematic, ads, anime, UGC, product videos, and more. Includes playable examples and creator attribution. (2026-12-14)
+- **watchingyourback1/ai-video-pricing-index** ⭐136 — AI video pricing data and MCP tools for HappyWan, Seedance 2.5, Kling 4.0 and Wan 3.0. Compare US subscriptions and API costs per clip by model, resolution and duration, with source links and check dates. (2026-12-17)
+- **ratneshjha/local-director** ⭐59 — Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM (2026-12-17)
+- **BeatAPI/awesome-seedance-2-5-prompts** ⭐32 — 🎬 Curated Seedance 2.5 video generation prompts — cinematic, anime, UGC, ads, storytelling, and more. Includes playable examples and creator attribution. (2026-11-30)
+- **magichourhq/skills** ⭐20 — AI media generation skills for Codex, Claude Code and other agents. Images, video and audio workflows using Magic Hour MCP or API. (2026-12-14)
 
 ## 🎯 Recomendaciones para UPTIME (libre albedrío)
 
@@ -71,4 +71,4 @@
 - Recomendaciones NO son aprobaciones — el usuario decide
 
 ---
-*Cerebro insights — 2026-12-17T05:12:02+00:00 — updated 2026-12-17T05:43:49+00:00*
+*Cerebro insights — 2026-12-17T07:30:45+00:00 — updated 2026-12-17T07:30:48+00:00*
