@@ -1,4 +1,4 @@
-# 🧠 Cerebro — búsqueda de cómputo GRATIS (CPU + GPU) — 2026-12-17T07:30:48+00:00
+# 🧠 Cerebro — búsqueda de cómputo GRATIS (CPU + GPU) — 2026-12-17T13:35:17+00:00
 
 > Reporta solo lo que ve. No inventa quotas ni precios. Si una API falla, se ve el error.
 > Fuente: GitHub Search API + HuggingFace API + Kaggle CLI. sin scripts de terceros.
@@ -8,17 +8,7 @@
 
 ## GitHub — repos relacionados con cómputo gratis
 ### Query: `free GPU`
-  Total ~653 repos
-  - **henrihallik/fetchdelta-client** ⭐0 — HTTP and MCP client for AI agents: compare GPU rental prices, find weather windows, check x402 seller activity, verify A2A and MCP directory records, and monitor public pages. Five skills, free previews and capped Base USDC payments.
-    https://github.com/henrihallik/fetchdelta-client
-  - **Zikmadol/trapline-ioc** ⭐1 — Free, first-party honeypot IOC feed — the only one focused on attacks against AI infrastructure: LLMjacking, GPU-probing, and prompt-abuse against exposed Ollama/vLLM/Jupyter/Ray servers. Plain IP lists + CSV/JSON, updated hourly. CC BY 4.0.
-    https://github.com/Zikmadol/trapline-ioc
-  - **yanstd888/awesome-free-ai** ⭐37 — Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
-    https://github.com/yanstd888/awesome-free-ai
-  - **441777523/softsky-ai-free-radar** ⭐1 — SoftSky 全球 AI 羊毛网 · 全球 AI & 云全免费资源雷达 | 7500+ 免费大模型 API / 白嫖 AI / 免绑卡额度 / 免费生图生视频 / 永久免费 VPS & GPU，每 10 分钟自动巡检更新
-    https://github.com/441777523/softsky-ai-free-radar
-  - **MarcoDeliaBot/freellmrank** ⭐2 — FreeLLMArena: the best free AI models ranked by real Arena votes, free online and on your own GPUs. Chat, coding, vision, image and video leaderboards, updated every day.
-    https://github.com/MarcoDeliaBot/freellmrank
+  ❌ HTTP Error 403: rate limit exceeded
 ### Query: `free CPU`
   ❌ HTTP Error 403: rate limit exceeded
 ### Query: `free compute credits`
@@ -39,13 +29,13 @@
   - **yjoonjang/inference-free-splade-ko-v1** — feature-extraction (⭐4 ⬇️0)
   - **Omartificial-Intelligence-Space/inference-free-splade-distilbert-base-Arabic-cased-nq** — feature-extraction (⭐3 ⬇️0)
   - **nlpai-lab/KURE-Sparse-nano-inference-free** — feature-extraction (⭐2 ⬇️0)
-  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️34)
+  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️33)
 ### Query: `video`
-  - **stabilityai/stable-video-diffusion-img2vid-xt** — image-to-video (⭐3424 ⬇️216282)
-  - **Lightricks/LTX-Video** — image-to-video (⭐2453 ⬇️2776329)
-  - **stabilityai/stable-video-diffusion-img2vid-xt-1-1** — image-to-video (⭐1316 ⬇️2058)
-  - **stabilityai/stable-video-diffusion-img2vid** — image-to-video (⭐1070 ⬇️49500)
-  - **meituan-longcat/LongCat-Video-Avatar-1.5** — ? (⭐901 ⬇️1876)
+  - **stabilityai/stable-video-diffusion-img2vid-xt** — image-to-video (⭐3425 ⬇️198971)
+  - **Lightricks/LTX-Video** — image-to-video (⭐2453 ⬇️3010053)
+  - **stabilityai/stable-video-diffusion-img2vid-xt-1-1** — image-to-video (⭐1317 ⬇️2058)
+  - **stabilityai/stable-video-diffusion-img2vid** — image-to-video (⭐1070 ⬇️47193)
+  - **meituan-longcat/LongCat-Video-Avatar-1.5** — ? (⭐901 ⬇️1831)
 
 ## Free compute — resumen honesto 2026
 **Free GPU:** Kaggle (T4, ~30h/week, 12h sessions) · Google Colab (T4 16GB, 12h, sin quota pub) · HF ZeroGPU (5 min/día, Gradio Spaces solo)
@@ -57,4 +47,4 @@
 - Para **BIZ ops** (Brevo +300/day, lead harvest, Hotel Colonial respuestas, publicar videos): SÍ — tareas seriales/paralelizables en CPU. GitHub Actions public = unlimited, GitLab CI 400 min, HF Spaces 2 vCPU, muchos endpoints de CPU en paralelo. Las tareas de pixelate/posteos/leads encajan.
 
 ---
-2026-12-17T07:30:48+00:00
+2026-12-17T13:35:17+00:00
