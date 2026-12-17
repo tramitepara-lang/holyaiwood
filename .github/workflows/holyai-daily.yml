@@ -45,7 +45,7 @@ jobs:
         run: python3 scripts/holyai/hotel_colonial.py
 
       - name: commit cerebro outputs
-        uses: actions/stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: '🧠 cerebro wake — $(date -u +%Y-%m-%dT%H:%M)'
+          commit_message: 'cerebro wake — $(date -u +%Y-%m-%dT%H:%M)'
           file_pattern: 'cerebro/*.md'
