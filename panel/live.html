@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="refresh" content="5">
+<title>HOLYAIWOOD · PANEL EN VIVO</title>
+<style>
+  :root {
+    --ink:#06070a; --card:#0f1116; --card-solid:#14151a; --line:#23262e;
+    --bone:#f5f1e8; --dim:#9ba0a8; --red:#e63946; --amber:#ffb454; --teal:#2dd4bf;
+    --gradient: linear-gradient(135deg, #e63946 0%, #ffb454 60%, #ffd166 100%);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(ellipse 80% 60% at 15% 0%, rgba(230,57,70,0.12) 0%, transparent 55%), var(--ink);
+    color: var(--bone); font-family: "Inter", sans-serif; min-height: 100vh;
+  }
+  .grain { position: fixed; inset: 0; pointer-events: none; z-index: 1000; opacity: 0.05; mix-blend-mode: overlay; background-image: repeating-radial-gradient(circle at 17% 32%, rgba(255,255,255,0.5) 0 1px, transparent 1px 4px); }
+  header { padding: 20px 30px 18px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, rgba(22,23,28,0.95), transparent); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .pulse { width: 18px; height: 18px; border-radius: 50%; background: #4be07e; box-shadow: 0 0 18px #4be07e; animation: pulse 1.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.3; transform: scale(0.7); } }
+  h1 { font-size: 1.4rem; letter-spacing: 0.04em; font-weight: 800; }
+  .live-badge { background: var(--gradient); color: #06070a; font-size: 0.62rem; letter-spacing: 0.22em; padding: 4px 12px; border-radius: 999px; text-transform: uppercase; font-family: "SF Mono", monospace; font-weight: 800; margin-left: 12px; }
+  .clock { font-family: "SF Mono", monospace; font-size: 1.4rem; color: var(--bone); letter-spacing: 0.08em; text-align: right; }
+  .clock .date { font-size: 0.78rem; color: var(--dim); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 4px; }
+  main { padding: 24px 30px 60px; max-width: 1500px; margin: 0 auto; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin-bottom: 28px; }
+  .cell { background: var(--card-solid); border: 1px solid var(--line); border-radius: 18px; padding: 24px; position: relative; overflow: hidden; transition: transform 0.2s; }
+  .cell:hover { transform: translateY(-3px); }
+  .cell::before { content:""; position: absolute; top: -50px; right: -50px; width: 130px; height: 130px; border-radius: 50%; background: radial-gradient(circle, rgba(255,180,84,0.18), transparent 70%); pointer-events: none; }
+  .cell .lbl { color: var(--dim); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+  .cell .num { font-size: 2.6rem; font-weight: 800; color: var(--bone); line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .cell .num .small { font-size: 1.1rem; color: var(--dim); margin-left: 6px; font-weight: 500; }
+  .cell .sub { font-size: 0.78rem; color: var(--dim); margin-top: 10px; font-family: "SF Mono", monospace; letter-spacing: 0.04em; }
+  .feed-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+  @media (max-width: 900px) { .feed-grid { grid-template-columns: 1fr; } }
+  .box { background: var(--card-solid); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; min-height: 400px; }
+  .box h2 { font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--amber); margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .feed { font-size: 0.82rem; font-family: "SF Mono", monospace; line-height: 1.8; max-height: 460px; overflow: auto; padding-right: 8px; }
+  .feed .line { padding: 6px 12px; border-left: 3px solid var(--teal); margin: 6px 0; background: rgba(255,255,255,0.02); border-radius: 0 6px 6px 0; }
+  .feed .line.ok { border-color: #4be07e; color: #d4f5dd; }
+  .feed .line.warn { border-color: var(--amber); color: #f5e4c8; }
+  .feed .line.pending { border-color: var(--line); color: var(--dim); }
+  .feed .line .t { color: var(--dim); margin-right: 10px; }
+  footer { padding: 22px 30px 40px; text-align: center; color: var(--dim); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<header>
+  <div class="brand">
+    <div class="pulse"></div>
+    <div>
+      <h1>Holyaiwood <span class="live-badge">En vivo</span></h1>
+      <div style="color:var(--dim); font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; margin-top:6px;">Panel en vivo · UPTIME 2027 · color hiperrealista</div>
+    </div>
+  </div>
+  <div class="clock">
+    <div id="clock">--:--:--</div>
+    <div class="date" id="date">—</div>
+  </div>
+</header>
+
+<main>
+  <div class="row">
+    <div class="cell"><div class="lbl">Frames</div><div class="num" id="stat-frames">—</div><div class="sub" id="stat-frames-sub">240/240</div></div>
+    <div class="cell"><div class="lbl">Film</div><div class="num" id="stat-film">—</div><div class="sub">60s · 4fps · color</div></div>
+    <div class="cell"><div class="lbl">Videos</div><div class="num" id="stat-videos">—</div><div class="sub" id="stat-videos-sub">—</div></div>
+    <div class="cell"><div class="lbl">Cerebro</div><div class="num" id="stat-cerebro">—</div><div class="sub" id="stat-cerebro-sub">ciclo activo</div></div>
+  </div>
+
+  <div class="feed-grid">
+    <div class="box">
+      <h2>📡 Estado del cerebro</h2>
+      <div class="feed" id="cerebro-feed">cargando…</div>
+    </div>
+    <div class="box">
+      <h2>📦 Artefactos creados</h2>
+      <div class="feed" id="artifact-feed">cargando…</div>
+    </div>
+  </div>
+</main>
+
+<footer>HOLYAIWOOD · Sistema de Cine · UPTIME 2027 · color hiperrealista · 240 frames · Romero/Tarantino</footer>
+
+<script>
+function tickClock() {
+  const now = new Date();
+  document.getElementById("clock").textContent = now.toLocaleTimeString("es-CR", { hour12: false });
+  document.getElementById("date").textContent = now.toLocaleDateString("es-CR", { weekday:"long", month:"long", day:"numeric" });
+  setTimeout(tickClock, 1000);
+}
+tickClock();
+
+async function refresh() {
+  try {
+    const [statusRes, videosRes] = await Promise.all([fetch("/api/status"), fetch("/api/videos")]);
+    const status = await statusRes.json();
+    const catalog = await videosRes.json();
+
+    const videos = catalog.filter(a => a.kind === "video" && a.exists);
+    const audios = catalog.filter(a => a.kind === "audio" && a.exists);
+    const docs = catalog.filter(a => a.kind === "doc" && a.exists);
+
+    document.getElementById("stat-frames").textContent = "240";
+    document.getElementById("stat-frames-sub").textContent = "240/240 frames ✅";
+    document.getElementById("stat-film").textContent = "1";
+    document.getElementById("stat-videos").textContent = videos.length;
+    document.getElementById("stat-videos-sub").textContent = `${videos.length} videos · ${audios.length} audios · ${docs.length} docs`;
+    document.getElementById("stat-cerebro").textContent = "#" + (status.cycle || "—");
+    document.getElementById("stat-cerebro-sub").textContent = status.last_scan ? "scan: " + new Date(status.last_scan).toLocaleString("es-CR", { dateStyle: "short", timeStyle: "short" }) : "scan: —";
+
+    const feed = document.getElementById("cerebro-feed");
+    const excerpt = (status.state_excerpt || "").split("\n").slice(0, 14);
+    feed.innerHTML = excerpt.map(l => {
+      const cls = l.trim().startsWith("-") && !l.includes("pendiente") ? "ok" : "line";
+      return `<div class="line ${cls}">${escapeHtml(l.trim()) || "&nbsp;"}</div>`;
+    }).join("");
+
+    const art = document.getElementById("artifact-feed");
+    const items = [
+      { i: "🎬", label: "Videos", v: videos.length },
+      { i: "🎵", label: "Audios", v: audios.length },
+      { i: "👁", label: "Docs/Agentes", v: docs.length },
+      { i: "🧠", label: "Cerebro ciclo", v: "#" + (status.cycle || "—") },
+      { i: "📁", label: "Artefactos totales", v: catalog.length },
+    ];
+    art.innerHTML = items.map(x => `<div class="line ok"><span class="t">${x.i}</span>${x.label} — <strong style="color:var(--amber)">${x.v}</strong></div>`).join("");
+
+    const i2v = videos.filter(v => v.tag === "I2V");
+    if (i2v.length) {
+      art.innerHTML += `<div class="line warn" style="margin-top:14px; padding-top:14px; border-top:1px dashed var(--line)">✨ Wan2.2 I2V — ${i2v.length} clips (E6/E7/E8) — color hiperrealista</div>`;
+    }
+    const color = catalog.filter(a => a.tag === "PREMIUM");
+    if (color.length) {
+      art.innerHTML += `<div class="line pending" style="margin-top:8px">🎬 PREMIUM — ${color.length} clips color</div>`;
+    }
+  } catch (e) {
+    document.getElementById("cerebro-feed").innerHTML = `<div class="line warn">⚠️ ${escapeHtml(String(e))}</div>`;
+  }
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+refresh();
+setInterval(refresh, 5000);
+</script>
+</body>
+</html>

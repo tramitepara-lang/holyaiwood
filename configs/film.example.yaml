@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# HOLYAIWOOD · Sistema de Cine — ejemplo de config de película
+# ─────────────────────────────────────────────────────────────────────────────
+# Este archivo es EJEMPLO — no es una película real.
+# El nuevo tool es GENÉRICO: no arrastra contenido de películas anteriores.
+# Para la nueva película, llena este archivo (o crea uno nuevo en configs/).
+
+pelicula:
+  titulo: "Sin título aún"
+  genero: "—"
+  estilo: "—"          # ej. "noir", "fantasy", "drama", "documental"
+  duracion_seg: 0
+  actos: 0
+
+# Reglas del pipeline (sin tocar, salvo que entiendas):
+pipeline:
+  plan:     true
+  script:   false    # feed el guión aquí (el usuario lo define)
+  prompts:  false
+  gen:      false    # clips (Wan 2.2 / Modal A100 / Kaggle)
+  faces:    false
+  parallax: false    # FASE F (2.5D)
+  film:     false    # FASE B (FILM selectivo)
+  montaje:  false
+  audio:    false
+  ship:     false
+
+# Apariencia (estilo visual de la película)
+visual:
+  res: "832x480"
+  fps: 24
+  duration_spec: "—"
+  palette: "—"        # ej. "oscuro + niebla", "dorado + noche"
+
+# GPU / costo — SIN gastos sin aprobación del usuario
+gpu:
+  modal_a100_40gb: false     # producción
+  kaggle_t4: false           # experimentos (GGUF 5B)
+  provision: 0               # planos a generar (0 = nada)
+
+# QA gates
+qa:
+  frames_minimo: 100     # por plano, real — no inventar
+  ffprobe_check: true
+  faces_check: false     # RetinaFace/Haar — requiere faces listas

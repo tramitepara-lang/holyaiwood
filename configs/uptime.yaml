@@ -1,0 +1,201 @@
+pelicula:
+  titulo: UPTIME
+  ano: 2027
+  duracion_seg: 60
+  frames: 240
+  fps: 24
+  resolucion: 832x480
+  estilo: color hyperrealistic (cinematic 2027)
+  contraste: 1.25
+  grano: fino (cinemático)
+  viñeta: leve
+  escenario: centro de datos abandonado
+  protagonista: técnico de mantenimiento solo con linterna
+  tecnica: horror de zombies, gore estético — Romero + Tarantino
+  activo: true
+  mvp_frames_minimo: 90
+  estilo_tecnico: color hyperrealistic cinematic — cinematic grain + contrast 1.25 + leve viñeta (UPTIME 2027)
+mvp:
+  frames:
+  - 1
+  - 90
+  modelo: frame 1 = flux1-schnell (gated — pendiente aceptación de licencia en HF) · frames 2-90 = SDXL base (✅ GENERADO)
+  txt2img:
+  - 1
+  img2img:
+  - 2
+  - 90
+  post: Romero 16mm
+escenas:
+- id: 1
+  nombre: La Ronda
+  frames:
+  - 1
+  - 30
+  duracion_seg: 7.5
+  tecnica: La primera presencia zombi — normalidad inquietante
+  seed: 2027001
+  kf: true
+  strength: null
+  prompt_flux: 'Technician with flashlight foreground, dark server room aisle, blinking server racks, 1968 16mm black-and-white, high contrast, heavy grain, vignette, Romero style. At far corridor end: decaying zombie silhouette, pale grey skin, hunched, blood trailing. Strictly 1 technician + 1 zombie. No couples.'
+  prompt: 'HUMANO TECHNICIAN with flashlight in foreground, dark server room aisle,
+    rows of blinking server racks, Eerie silence, 1968 16mm film, black and white,
+    high contrast, heavy grain, vignette, Romero style. At the far end of the corridor:
+    a decaying ZOMBIE silhouetted, pale grey skin, hunched, blood trailing on boots.
+    Strictly 1 technician + 1 zombie, no other people, no couples, no romantic scenes.'
+  negative_prompt: couple, romantic, two people, modern, flashy, colorful, sunny
+- id: 2
+  nombre: La Sombra
+  frames:
+  - 31
+  - 60
+  duracion_seg: 7.5
+  tecnica: El zombi — silueta y movimiento lento
+  seed: 2027001
+  kf: false
+  strength: 0.25
+  prompt: A decaying ZOMBIE hand pressing against a cracked server cable in the locker
+    door, pale grey skin, bloodied clawing fingers, in the foreground. The HUMAN TECHNICIAN's
+    gloved hand reaches for the door, trembling. 1968 16mm film, black and white,
+    heavy grain, high contrast, flashlight beam raking across the flesh. Romero B&N
+    flicker, vignette.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 3
+  nombre: La Reacción
+  frames:
+  - 61
+  - 90
+  duracion_seg: 7.5
+  tecnica: El primer ataque — reacción y gore estético
+  seed: 2027002
+  kf: true
+  strength: 0.28
+  prompt: Extreme close up on a HUMAN TECHNICIAN's face, illuminated by flashlight
+    from below. Eyes wide in primal terror. A decaying ZOMBIE lunges from the server
+    aisle behind him, pale skin, blood splashes on his forearm. 1968 16mm film, black
+    and white, heavy contrast, heavy grain, vignette. Romero 16mm B&N, Tarantino-style
+    violence beat.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 4
+  nombre: El Reflejo
+  frames:
+  - 91
+  - 120
+  duracion_seg: 7.5
+  tecnica: El reflejo — zombi detrás del técnico
+  seed: 2027002
+  kf: false
+  strength: 0.26
+  prompt: Close up on a HUMAN TECHNICIAN's face, reflected in a dark monitor screen.
+    In the faint reflection behind him, a decaying ZOMBIE silhouette looms just outside
+    the door, grey skin, torn shirt, open jaw. 1968 16mm film, black and white, high
+    contrast, heavy grain. Romero B&N, vignette.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 5
+  nombre: La Mano
+  frames:
+  - 121
+  - 150
+  duracion_seg: 7.5
+  tecnica: Gore estético — mano zombi y mancha
+  seed: 2027003
+  kf: true
+  strength: 0.3
+  prompt: Extreme close up on a pale, bloodied ZOMBIE hand pressing against a cracked
+    finger-glass server door, dirt-covered, dark stains seeping from sleeve, nails
+    dark and cracked. 1968 16mm film, black and white, high contrast, heavy grain.
+    Romero B&N, Tarantino-style gore — stylized, beautiful, grotesque.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 6
+  nombre: La Huida
+  frames:
+  - 151
+  - 180
+  duracion_seg: 7.5
+  tecnica: La huida — cámara en mano simulada, gore en fuga
+  seed: 2027003
+  kf: false
+  strength: 0.32
+  prompt: Shaky, disoriented camera angle. A HUMAN TECHNICIAN stumbles backward through
+    the server aisle, flashlight beam swinging wildly, a ZOMBIE lurching behind him
+    — pale skin, bloody claw reaching forward. Dust motes, panic. 1968 16mm film,
+    black and white, heavy contrast, heavy grain, vignette. Romero B&N.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 7
+  nombre: La Caída
+  frames:
+  - 181
+  - 210
+  duracion_seg: 7.5
+  tecnica: La caída — POV, ataque
+  seed: 2027004
+  kf: true
+  strength: 0.3
+  prompt: Camera lies on the concrete floor, tilted at a Dutch angle. A HUMAN TECHNICIAN's
+    legs kick weakly, then go still. A ZOMBIE silhouette fills the frame above — grey
+    skin, arms spread, heavy shadow. Dust motes in the single beam of flashlight.
+    1968 16mm film, black and white, heavy grain, crushed blacks, vignette. Romero
+    B&N.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+- id: 8
+  nombre: El Final
+  frames:
+  - 211
+  - 240
+  duracion_seg: 7.5
+  tecnica: El final — gore máximo, pantalla negra + audio
+  seed: 2027004
+  kf: false
+  strength: 0.25
+  prompt: Almost entirely black frame. A faint sliver of light at the top edge, and
+    the silhouette of a ZOMBIE head leaning down into frame from above — grey skin,
+    blood pooling in hair, jaw open. 1968 16mm film, black and white, heavy grain,
+    crushed blacks, vignette. Romero B&N, Tarantino gore aesthetic.
+  negative_prompt: blurry, low quality, jpeg artifacts, distorted anatomy
+audio:
+  fuente: ElevenLabs (free tier 10k chars/mes) o Coqui TTS (local)
+  pistas:
+  - escena: 2
+    efecto: arrastre lento, húmedo
+    detalle: sonido de zombi cargando, grave
+  - escena: 5
+    efecto: gorgoteo bajo, casi subliminal
+    detalle: gore auditivo — charco, sangre
+  - escena: 7
+    efecto: golpe seco + silencio + respiración agitada
+    detalle: shock + después
+  - escena: 8
+    efecto: zumbido de servidores + masticar lento rítmico
+    detalle: el golpe final
+  respiracion_tecnico:
+  - Escena 3
+  - Escena 6
+semantica:
+  negativos_a_no_usar:
+  - cartoonish
+  - anime
+  - sillicon
+  positivos:
+  - zombie
+  - gore
+  - blood
+  - decay
+  - rotting
+  - pale flesh
+  - bloodied
+  - clawing
+  - torn
+  - Romero
+  - Tarantino
+  - 16mm B&N
+  - high contrast
+  - heavy grain
+estado:
+  activo: true
+  creado_en: '2026-12-15'
+  corregido_en: '2026-12-15'
+  mvp_estado: ✅ GENERADO 240/240 frames — frames 1-240 (Escenas 1-8) — scene 1-8
+  post_proceso: ✅ Color hyperrealistic — contrast 1.25 + cinematic grain + viñeta leve
+  frames_generados: 240
+  frames_restantes: 0
+  video_mvp: uptime/post/film_scenic.mp4 (60s, 4fps, 832x480, h264 + AAC)

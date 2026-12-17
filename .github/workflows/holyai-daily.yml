@@ -1,0 +1,51 @@
+# HOLYAI Daily — working headless, sleep-time
+# Schedule: 12:30 UTC = 06:30 AM America/Guatemala (TZ)
+# Public repo = unlimited minutes. Private = 2,000 min/month.
+name: HOLYAI — Daily scan
+
+on:
+  schedule:
+    - cron: '30 12 * * *'   # 12:30 UTC = 06:30 AM Guatemala (hour-bed)
+  workflow_dispatch:        # manual backfill
+
+permissions:
+  contents: write           # needs commit for outputs
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20     # no more than 20 min per scan
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: cerebro sleep-time
+        run: python3 cerebro/brain.py --sleep-time
+
+      - name: biz ops — Brevo (lead harvest, prep)
+        if: ${{ secrets.BREVO_API_KEY != '' }}
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: python3 scripts/holyai/brevo_send.py
+
+      - name: biz ops — leads (harvest)
+        env:
+          SCRAPER_TARGETS: ${{ secrets.SCRAPER_TARGETS }}
+        run: python3 scripts/holyai/lead_harvest.py
+
+      - name: biz ops — Hotel Colonial replies
+        env:
+          HOTEL_ADDRESS: ${{ secrets.HOTEL_ADDRESS }}
+          HOTEL_SMTP_USER: ${{ secrets.HOTEL_SMTP_USER }}
+          HOTEL_SMTP_PASSWORD: ${{ secrets.HOTEL_SMTP_PASSWORD }}
+        run: python3 scripts/holyai/hotel_colonial.py
+
+      - name: commit cerebro outputs
+        uses: actions/stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: '🧠 cerebro wake — $(date -u +%Y-%m-%dT%H:%M)'
+          file_pattern: 'cerebro/*.md'

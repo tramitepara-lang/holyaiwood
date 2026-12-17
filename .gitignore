@@ -1,0 +1,44 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+secrets/
+
+# Local cerebro outputs (no PII / no raw API data — markdown + JSON state ok, real leads excluded)
+cerebro/leads_*.json
+cerebro/.cache.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Build
+node_modules/
+build/
+dist/
+
+# Media (built artifacts — do not commit to public repo)
+uptime/*.mp4
+uptime/*.wav
+uptime/*.png
+uptime/i2v_all/
+uptime/t2v_v2/
+uptime/i2v/
+uptime/audio/
+*.mp4
+*.wav
+*.png
+
+# Archive (pre-v2 code, old artifacts)
+archive/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local financial data — NEVER public
+cerebro/billing_2026-12.csv
+cerebro/billing_summary.md
