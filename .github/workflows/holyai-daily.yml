@@ -27,9 +27,9 @@ jobs:
         run: python3 cerebro/brain.py --sleep-time
 
       - name: biz ops — Brevo (lead harvest, prep)
-        if: ${{ secrets.BREVO_API_KEY != '' }}
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
         run: python3 scripts/holyai/brevo_send.py
 
       - name: biz ops — leads (harvest)
