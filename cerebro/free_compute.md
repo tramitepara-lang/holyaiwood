@@ -1,4 +1,4 @@
-# 🧠 Cerebro — búsqueda de cómputo GRATIS (CPU + GPU) — 2026-12-17T13:35:17+00:00
+# 🧠 Cerebro — búsqueda de cómputo GRATIS (CPU + GPU) — 2026-12-18T13:29:41+00:00
 
 > Reporta solo lo que ve. No inventa quotas ni precios. Si una API falla, se ve el error.
 > Fuente: GitHub Search API + HuggingFace API + Kaggle CLI. sin scripts de terceros.
@@ -20,7 +20,7 @@
 
 ## HuggingFace — modelos/reseñas de free compute
 ### Query: `free GPU`
-  - **kksukk/hubert_zeroth_gpu_freeze** — automatic-speech-recognition (⭐0 ⬇️26)
+  - **kksukk/hubert_zeroth_gpu_freeze** — automatic-speech-recognition (⭐0 ⬇️25)
   - **sanchit-gandhi/large-32-2-ts-freeze-28k-wer-10-non-commercial-gpu** — ? (⭐0 ⬇️0)
   - **freegpu/kryptonite_gpt2** — ? (⭐0 ⬇️0)
   - **freegpu/kryptonite_chat** — ? (⭐0 ⬇️4)
@@ -29,13 +29,13 @@
   - **yjoonjang/inference-free-splade-ko-v1** — feature-extraction (⭐4 ⬇️0)
   - **Omartificial-Intelligence-Space/inference-free-splade-distilbert-base-Arabic-cased-nq** — feature-extraction (⭐3 ⬇️0)
   - **nlpai-lab/KURE-Sparse-nano-inference-free** — feature-extraction (⭐2 ⬇️0)
-  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️33)
+  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️30)
 ### Query: `video`
-  - **stabilityai/stable-video-diffusion-img2vid-xt** — image-to-video (⭐3425 ⬇️198971)
-  - **Lightricks/LTX-Video** — image-to-video (⭐2453 ⬇️3010053)
-  - **stabilityai/stable-video-diffusion-img2vid-xt-1-1** — image-to-video (⭐1317 ⬇️2058)
-  - **stabilityai/stable-video-diffusion-img2vid** — image-to-video (⭐1070 ⬇️47193)
-  - **meituan-longcat/LongCat-Video-Avatar-1.5** — ? (⭐901 ⬇️1831)
+  - **stabilityai/stable-video-diffusion-img2vid-xt** — image-to-video (⭐3426 ⬇️184056)
+  - **Lightricks/LTX-Video** — image-to-video (⭐2455 ⬇️3144806)
+  - **stabilityai/stable-video-diffusion-img2vid-xt-1-1** — image-to-video (⭐1318 ⬇️2058)
+  - **stabilityai/stable-video-diffusion-img2vid** — image-to-video (⭐1070 ⬇️45740)
+  - **meituan-longcat/LongCat-Video-Avatar-1.5** — ? (⭐900 ⬇️1760)
 
 ## Free compute — resumen honesto 2026
 **Free GPU:** Kaggle (T4, ~30h/week, 12h sessions) · Google Colab (T4 16GB, 12h, sin quota pub) · HF ZeroGPU (5 min/día, Gradio Spaces solo)
@@ -47,4 +47,4 @@
 - Para **BIZ ops** (Brevo +300/day, lead harvest, Hotel Colonial respuestas, publicar videos): SÍ — tareas seriales/paralelizables en CPU. GitHub Actions public = unlimited, GitLab CI 400 min, HF Spaces 2 vCPU, muchos endpoints de CPU en paralelo. Las tareas de pixelate/posteos/leads encajan.
 
 ---
-2026-12-17T13:35:17+00:00
+2026-12-18T13:29:41+00:00

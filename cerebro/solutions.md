@@ -1,4 +1,4 @@
-# 🧠 Cerebro — soluciones para el sistema HOLYAI (sleep-time) — 2026-12-17T13:35:18+00:00
+# 🧠 Cerebro — soluciones para el sistema HOLYAI (sleep-time) — 2026-12-18T13:29:41+00:00
 
 > Search GitHub + HF para patrones de automatización/sleep.
 > Intento: leer el estado actual + lo que está en repo cerebro/ + lo que la web dice.
@@ -21,7 +21,7 @@
   - **yjoonjang/inference-free-splade-ko-v1** — feature-extraction (⭐4 ⬇️0)
   - **Omartificial-Intelligence-Space/inference-free-splade-distilbert-base-Arabic-cased-nq** — feature-extraction (⭐3 ⬇️0)
   - **nlpai-lab/KURE-Sparse-nano-inference-free** — feature-extraction (⭐2 ⬇️0)
-  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️33)
+  - **tomaarsen/inference-free-splade-bert-tiny-nq** — feature-extraction (⭐1 ⬇️30)
 ### CPU inference small
 
 ## HOLYAI system analysis (cerebro conclusion)
@@ -54,4 +54,4 @@
 - Local .github/workflows/ — or enable push access
 
 ---
-2026-12-17T13:35:18+00:00
+2026-12-18T13:29:41+00:00

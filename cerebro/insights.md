@@ -1,13 +1,17 @@
-# 🧠 Cerebro — Insights — 2026-12-17T13:35:17+00:00
+# 🧠 Cerebro — Insights — 2026-12-18T13:29:41+00:00
 
 > Cerebro piensa, no solo registra. Recomendaciones para UPTIME basadas en lo que vio en el scan.
 > Hallazgo: la API `/trending` de HuggingFace **no filtra por search** — usamos `/api/models?search=` (más fiable).
 
 ## 📊 Top movers (latest scan)
 
-*Último scan: `2026-12-17T13:35:16+00:00`*
+*Último scan: `2026-12-18T13:29:38+00:00`*
 
-- (sin repos en el scan — GitHub pudo rate-limit)
+- **Likely7/Veyra-NRVideo** ⭐7246 — Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience. (2026-12-18)
+- **ZeroLu/awesome-seedance** ⭐2926 — The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows. (2026-12-18)
+- **FurkanGozukara/Stable-Diffusion** ⭐2799 — FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFake, TTS, Animation, Text To Video, Tutorials, Guides, Lectures, Courses, ComfyUI, Google Colab, RunPod, Kaggle, NoteBooks, ControlNet, TTS, Voice Cloning, AI, AI News, ML, ML News, News, Tech, Tech News, Kohya, Midjourney, RunPod (2026-12-16)
+- **ThinkFlowLab/OpenDirector** ⭐938 — Build an easy-to-use workflow for the next generation of video creation with agent (2026-12-18)
+- **shootthesound/Fizgig** ⭐898 — Fizgig — LoRA & Fine-tune Studio for Klein 9B, Krea 2, MiniMax H3, Qwen Image 2.1, Anima & Z-Image Turbo and Ace-Step XL: train, fine-tune, profile, repair and extract LoRAs & LoKR for Image, Video & Music Models (2026-12-17)
 
 ## 🎯 Recomendaciones para UPTIME (libre albedrío)
 
@@ -67,4 +71,4 @@
 - Recomendaciones NO son aprobaciones — el usuario decide
 
 ---
-*Cerebro insights — 2026-12-17T13:35:16+00:00 — updated 2026-12-17T13:35:17+00:00*
+*Cerebro insights — 2026-12-18T13:29:38+00:00 — updated 2026-12-18T13:29:41+00:00*
